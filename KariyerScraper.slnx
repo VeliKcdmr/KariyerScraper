@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="KariyerScraper.API/KariyerScraper.API.csproj" />
+  <Project Path="KariyerScraper.Mobile/KariyerScraper.Mobile.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="KariyerScraper.Windows/KariyerScraper.Windows.csproj" Id="a0e833b1-3ab7-4ca3-8674-ebbfb69d5325" />
+</Solution>
